@@ -1,6 +1,5 @@
-var C='kargorapor-v1';
-var C='kargorapor-v2';
-var CORE=['./','./index.html','./manifest.json','./icon-192.png','./icon-512.png','./legal.css'];
+var C='kargorapor-v3';
+var CORE=['./','./index.html','./bot.js','./manifest.json','./icon-192.png','./icon-512.png','./legal.css'];
 
 self.addEventListener('install',function(e){
   e.waitUntil(caches.open(C).then(function(c){return c.addAll(CORE);}));
